@@ -1,0 +1,8 @@
+venv
+cpims/settings.py
+.history
+.history/*
+.pyc
+__pycache__
+*.pyc
+migrations

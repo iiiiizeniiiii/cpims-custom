@@ -1,0 +1,417 @@
+pk,the_order,field_name,item_category,item_id,item_description,item_description_short,item_sub_category,user_configurable,sms_keyword,is_void
+42000,1,si_holding_place_id,Holding places,HPPST,Police station,Police station,,FALSE,FALSE,FALSE
+42001,2,si_holding_place_id,Holding places,HPCRH,Remand Home,Remand Home,,FALSE,FALSE,FALSE
+42002,3,si_holding_place_id,Holding places,HPCCI,Charitable Children Institution,CCI,,FALSE,FALSE,FALSE
+42003,1,si_risk_assess_a1,Risk Assessment 1,SRAA1A,a. Three or more prior arrests,a. Three or more prior arrests,,FALSE,FALSE,FALSE
+42004,2,si_risk_assess_a1,Risk Assessment 1,SRAA1B,b. Two or more prior findings of guilty,b. Two or more prior findings of guilty,,FALSE,FALSE,FALSE
+42005,3,si_risk_assess_a1,Risk Assessment 1,SRAA1C,c. Two or more failures to comply,c. Two or more failures to comply,,FALSE,FALSE,FALSE
+42006,4,si_risk_assess_a1,Risk Assessment 1,SRAA1D,d. Prior SCCO's supervision/Probation,d. Prior SCCO's supervision/Probation,,FALSE,FALSE,FALSE
+42007,5,si_risk_assess_a1,Risk Assessment 1,SRAA1E,e. Prior custody,e. Prior custody,,FALSE,FALSE,FALSE
+42008,1,si_risk_assess_a2,Risk Assessment 2,SRAA2A,a. Inadequate supervision,a. Inadequate supervision,,FALSE,FALSE,FALSE
+42009,2,si_risk_assess_a2,Risk Assessment 2,SRAA2B,b. Difficulty in controlling behaviour,b. Difficulty in controlling behaviour,,FALSE,FALSE,FALSE
+42010,3,si_risk_assess_a2,Risk Assessment 2,SRAA2C,c. Inappropriate discipline,c. Inappropriate discipline,,FALSE,FALSE,FALSE
+42011,4,si_risk_assess_a2,Risk Assessment 2,SRAA2D,d. Inconsistent parenting,d. Inconsistent parenting,,FALSE,FALSE,FALSE
+42012,5,si_risk_assess_a2,Risk Assessment 2,SRAA2E,e. Poor relations/father-child,e. Poor relations/father-child,,FALSE,FALSE,FALSE
+42013,6,si_risk_assess_a2,Risk Assessment 2,SRAA2F,f. Poor relations/mother-child,f. Poor relations/mother-child,,FALSE,FALSE,FALSE
+42014,1,si_risk_assess_a3,Risk Assessment 3,SRAA3A,a. Disruptive classroom behaviour,a. Disruptive classroom behaviour,,FALSE,FALSE,FALSE
+42015,2,si_risk_assess_a3,Risk Assessment 3,SRAA3B,b. Disruptive behaviour on school property,b. Disruptive behaviour on school property,,FALSE,FALSE,FALSE
+42016,3,si_risk_assess_a3,Risk Assessment 3,SRAA3C,c. Low Achievement,c. Low Achievement,,FALSE,FALSE,FALSE
+42017,4,si_risk_assess_a3,Risk Assessment 3,SRAA3D,d. Problems with peers,d. Problems with peers,,FALSE,FALSE,FALSE
+42018,5,si_risk_assess_a3,Risk Assessment 3,SRAA3E,e. Problems with teachers,e. Problems with teachers,,FALSE,FALSE,FALSE
+42019,6,si_risk_assess_a3,Risk Assessment 3,SRAA3F,f. Truancy,f. Truancy,,FALSE,FALSE,FALSE
+42020,7,si_risk_assess_a3,Risk Assessment 3,SRAA3G,g. Unemployed/not seeking employment,g. Unemployed/not seeking employment,,FALSE,FALSE,FALSE
+42021,1,si_risk_assess_a4,Risk Assessment 4,SRAA4A,a. Some delinquent acquaintances,a. Some delinquent acquaintances,,FALSE,FALSE,FALSE
+42022,2,si_risk_assess_a4,Risk Assessment 4,SRAA4B,b. Some delinquent friends,b. Some delinquent friends,,FALSE,FALSE,FALSE
+42023,3,si_risk_assess_a4,Risk Assessment 4,SRAA4C,c. No or few positive acquaintances,c. No or few positive acquaintances,,FALSE,FALSE,FALSE
+42024,4,si_risk_assess_a4,Risk Assessment 4,SRAA4D,d. Nor or few positive friends,d. Nor or few positive friends,,FALSE,FALSE,FALSE
+42025,1,si_risk_assess_a5,Risk Assessment 5,SRAA5A,a. Occasional drug use,a. Occasional drug use,,FALSE,FALSE,FALSE
+42026,2,si_risk_assess_a5,Risk Assessment 5,SRAA5B,b. Chronic drug use,b. Chronic drug use,,FALSE,FALSE,FALSE
+42027,3,si_risk_assess_a5,Risk Assessment 5,SRAA5C,c. Chronic alcohol abuse,c. Chronic alcohol abuse,,FALSE,FALSE,FALSE
+42028,4,si_risk_assess_a5,Risk Assessment 5,SRAA5D,d. Substance abuse interferes with life,d. Substance abuse interferes with life,,FALSE,FALSE,FALSE
+42029,5,si_risk_assess_a5,Risk Assessment 5,SRAA5E,e. Substance abuse linked to the offence(s),e. Substance abuse linked to the offence(s),,FALSE,FALSE,FALSE
+42030,1,si_risk_assess_a6,Risk Assessment 6,SRAA6A,a. Limited organized activities,a. Limited organized activities,,FALSE,FALSE,FALSE
+42031,2,si_risk_assess_a6,Risk Assessment 6,SRAA6B,b. Could make better use of time,b. Could make better use of time,,FALSE,FALSE,FALSE
+42032,3,si_risk_assess_a6,Risk Assessment 6,SRAA6C,c. No personal interests,c. No personal interests,,FALSE,FALSE,FALSE
+42033,1,si_risk_assess_a7,Risk Assessment 7,SRAA7A,a. Away from home for more than one month,a. Away from home for more than one month,,FALSE,FALSE,FALSE
+42034,2,si_risk_assess_a7,Risk Assessment 7,SRAA7B,b. Sleep on the street,b. Sleep on the street,,FALSE,FALSE,FALSE
+42035,3,si_risk_assess_a7,Risk Assessment 7,SRAA7C,c. Changed name/age,c. Changed name/age,,FALSE,FALSE,FALSE
+42036,4,si_risk_assess_a7,Risk Assessment 7,SRAA7D,d. Scavenging,d. Scavenging,,FALSE,FALSE,FALSE
+42037,5,si_risk_assess_a7,Risk Assessment 7,SRAA7E,e. Tattooing,e. Tattooing,,FALSE,FALSE,FALSE
+42038,6,si_risk_assess_a7,Risk Assessment 7,SRAA7F,f. Identification with a base,f. Identification with a base,,FALSE,FALSE,FALSE
+42039,1,si_risk_assess_a8,Risk Assessment 8,SRAA8A,a. Inflated self-esteem,a. Inflated self-esteem,,FALSE,FALSE,FALSE
+42040,2,si_risk_assess_a8,Risk Assessment 8,SRAA8B,b. Physically aggressive,b. Physically aggressive,,FALSE,FALSE,FALSE
+42041,3,si_risk_assess_a8,Risk Assessment 8,SRAA8C,c. Tantrums,c. Tantrums,,FALSE,FALSE,FALSE
+42042,4,si_risk_assess_a8,Risk Assessment 8,SRAA8D,d. Short attention span,d. Short attention span,,FALSE,FALSE,FALSE
+42043,5,si_risk_assess_a8,Risk Assessment 8,SRAA8E,e. Poor frustration tolerance,e. Poor frustration tolerance,,FALSE,FALSE,FALSE
+42044,6,si_risk_assess_a8,Risk Assessment 8,SRAA8F,f. Inadequate guilt feelings,f. Inadequate guilt feelings,,FALSE,FALSE,FALSE
+42045,7,si_risk_assess_a8,Risk Assessment 8,SRAA8G,"g. Verbally aggressive, impudent","g. Verbally aggressive, impudent",,FALSE,FALSE,FALSE
+42046,1,si_risk_assess_a9,Risk Assessment 9,SRAA9A,a. Antisocial/pro-criminal attitudes,a. Antisocial/pro-criminal attitudes,,FALSE,FALSE,FALSE
+42047,2,si_risk_assess_a9,Risk Assessment 9,SRAA9B,b. Not seeking help,b. Not seeking help,,FALSE,FALSE,FALSE
+42048,3,si_risk_assess_a9,Risk Assessment 9,SRAA9C,c. Actively rejecting help,c. Actively rejecting help,,FALSE,FALSE,FALSE
+42049,4,si_risk_assess_a9,Risk Assessment 9,SRAA9D,d. Defies Authority,d. Defies Authority,,FALSE,FALSE,FALSE
+42050,5,si_risk_assess_a9,Risk Assessment 9,SRAA9E,"e. Callous, little concern for others","e. Callous, little concern for others",,FALSE,FALSE,FALSE
+42051,1,legal_services_id,Legal services,LSPRB,Pro-bono,Pro-bono,,FALSE,FALSE,FALSE
+42052,2,legal_services_id,Legal services,LSLPR,Legal representation,Legal representation,,FALSE,FALSE,FALSE
+42053,3,legal_services_id,Legal services,LSPBA,Plea bargaining,Plea bargaining,,FALSE,FALSE,FALSE
+42054,4,legal_services_id,Legal services,LSSBB,Sensitization on bail and bond,Sensitization on bail and bond,,FALSE,FALSE,FALSE
+42055,5,legal_services_id,Legal services,LSTSR,Training in self-representation,Training in self-representation,,FALSE,FALSE,FALSE
+42056,1,legal_services_provider_id,Legal services provider,LSPGV,Government Institution,Government Institution,,FALSE,FALSE,FALSE
+42057,2,legal_services_provider_id,Legal services provider,LSPNG,Non-State Institution,Non-State Institution,,FALSE,FALSE,FALSE
+42058,1,case_status_id,Case status,LCSFR,Fresh,Fresh,,FALSE,FALSE,FALSE
+42059,2,case_status_id,Case status,LCSPH,Partly heard,Partly heard,,FALSE,FALSE,FALSE
+42060,3,case_status_id,Case status,LCSFI,Finalized,Finalized,,FALSE,FALSE,FALSE
+42061,4,case_status_id,Case status,LCSUK,Unknown,Unknown,,FALSE,FALSE,FALSE
+42062,1,legal_rep_id,Legal representation,LPPRP,Pro bono,Pro bono,,FALSE,FALSE,FALSE
+42063,2,legal_rep_id,Legal representation,LPPUP,Paid-up advocate,Paid-up advocate,,FALSE,FALSE,FALSE
+42064,3,legal_rep_id,Legal representation,LPPRS,Pro se,Pro se,,FALSE,FALSE,FALSE
+42065,1,court_decision_id,Court decision,CDINT,Interim,Interim,,FALSE,FALSE,FALSE
+42066,2,court_decision_id,Court decision,CDFIN,Final,Final,,FALSE,FALSE,FALSE
+42067,1,legal_declare_officer,Legal declaration officer,LDCO,Secretary/Children officer,Secretary/Children officer,,FALSE,FALSE,FALSE
+42068,2,legal_declare_officer,Legal declaration officer,LDPA,Power of Attorney,Power of Attorney,,FALSE,FALSE,FALSE
+42069,3,legal_declare_officer,Legal declaration officer,LDPR,Parent,Parent,,FALSE,FALSE,FALSE
+42070,4,legal_declare_officer,Legal declaration officer,LDGD,Guardian,Guardian,,FALSE,FALSE,FALSE
+42071,1,ref_reasons_id,Referral reasons,RFRCO,By Court Order,By Court Order,,FALSE,FALSE,FALSE
+42072,2,ref_reasons_id,Referral reasons,RFRSP,Supervision,Supervision,,FALSE,FALSE,FALSE
+42073,3,ref_reasons_id,Referral reasons,RFROT,Others,Others,,FALSE,FALSE,FALSE
+42074,1,ref_documents_id,Referral documents,RFDCR,Case Record Sheet,Case Record Sheet,,FALSE,FALSE,FALSE
+42075,2,ref_documents_id,Referral documents,RFDSI,Social Inquiry Report,Social Inquiry Report,,FALSE,FALSE,FALSE
+42076,3,ref_documents_id,Referral documents,RFDCO,Court Order,Court Order,,FALSE,FALSE,FALSE
+42077,4,ref_documents_id,Referral documents,RFDAF,Assessment form,Assessment form,,FALSE,FALSE,FALSE
+42078,5,ref_documents_id,Referral documents,RFDWP,Written promise,Written promise,,FALSE,FALSE,FALSE
+42079,6,ref_documents_id,Referral documents,RFDOT,"Any other document,  e.g. Medical Report / Birth Certificate","Any other document,  e.g. Medical Report / Birth Certificate",,FALSE,FALSE,FALSE
+42080,7,ref_documents_id,Referral documents,RFDIP,Individual Treatment Plan,Individual Treatment Plan,,FALSE,FALSE,FALSE
+42081,8,ref_documents_id,Referral documents,RFDMP,Monthly progress report,Monthly progress report,,FALSE,FALSE,FALSE
+42082,1,reunification_basis_id,Reunification basis,REUCO,"Court order (Expiry of the order,  Express order)","Court order (Expiry of the order,  Express order)",,FALSE,FALSE,FALSE
+42083,2,reunification_basis_id,Reunification basis,REUSC,Authorization letter from SCCO,Authorization letter from SCCO,,FALSE,FALSE,FALSE
+42084,3,reunification_how_id,Reunification basis,REHRP,Release to the parent at the institution,Release to the parent at the institution,,FALSE,FALSE,FALSE
+42085,4,reunification_how_id,Reunification basis,REHTF,Taken to the family,Taken to the family,,FALSE,FALSE,FALSE
+42086,1,reunification_followup_ids,Reunification follow up,RFUSU,Supervision,Supervision,,FALSE,FALSE,FALSE
+42087,2,reunification_followup_ids,Reunification follow up,RFUFS,Family Strengthening,Family Strengthening,,FALSE,FALSE,FALSE
+42088,3,reunification_followup_ids,Reunification follow up,RFUCO,Counselling,Counselling,,FALSE,FALSE,FALSE
+42089,4,reunification_followup_ids,Reunification follow up,RFUES,Education Support,Education Support,,FALSE,FALSE,FALSE
+42090,5,reunification_followup_ids,Reunification follow up,RFUEE,Economic Empowerment: Assistive Devices,Economic Empowerment: Assistive Devices,,FALSE,FALSE,FALSE
+42091,6,reunification_followup_ids,Reunification follow up,RFUTK,Income Generating Tool Kits,Income Generating Tool Kits,,FALSE,FALSE,FALSE
+42092,1,counselling_type_id,Counselling type,COTIC,Individual counselling,Individual counselling,,FALSE,FALSE,FALSE
+42093,2,counselling_type_id,Counselling type,COTGC,Group counselling,Group counselling,,FALSE,FALSE,FALSE
+42094,3,counselling_reason_id,Counselling type,CRRO,Routine,Routine,,FALSE,FALSE,FALSE
+42095,4,counselling_reason_id,Counselling type,CRCI,Child Initiated,Child Initiated,,FALSE,FALSE,FALSE
+42096,5,counselling_reason_id,Counselling type,CRII,Institute Initiated,Institute Initiated,,FALSE,FALSE,FALSE
+42097,6,counselling_reason_id,Counselling type,CRPI,Parent Initiated,Parent Initiated,,FALSE,FALSE,FALSE
+42098,7,counselling_reason_id,Counselling type,CRCOI,Court Initiated,Court Initiated,,FALSE,FALSE,FALSE
+42099,8,counselling_reason_id,Counselling type,CROT,Others,Others,,FALSE,FALSE,FALSE
+42100,1,counselling_attendance_id,Counselling attendance,CATPU,Punctual,Punctual,,FALSE,FALSE,FALSE
+42101,2,counselling_attendance_id,Counselling attendance,CATOT,Occasionally Tardy,Occasionally Tardy,,FALSE,FALSE,FALSE
+42102,3,counselling_attendance_id,Counselling attendance,CATHL,Habitual Late,Habitual Late,,FALSE,FALSE,FALSE
+42103,4,counselling_attendance_id,Counselling attendance,CATOT,Other,Other,,FALSE,FALSE,FALSE
+42104,5,counselling_appearance_id,Counselling attendance,CAPNC,Neat - Clean,Neat - Clean,,FALSE,FALSE,FALSE
+42105,6,counselling_appearance_id,Counselling attendance,CAUNK,Unkempt,Unkempt,,FALSE,FALSE,FALSE
+42106,7,counselling_appearance_id,Counselling attendance,CAOTH,Other,Other,,FALSE,FALSE,FALSE
+42107,1,counselling_attitude_id,Couselling attitude,CATTW,Willing,Willing,,FALSE,FALSE,FALSE
+42108,2,counselling_attitude_id,Couselling attitude,CATTE,Eager,Eager,,FALSE,FALSE,FALSE
+42109,3,counselling_attitude_id,Couselling attitude,CATTP,Pleasant,Pleasant,,FALSE,FALSE,FALSE
+42110,4,counselling_attitude_id,Couselling attitude,CATTO,Other,Other,,FALSE,FALSE,FALSE
+42111,1,counsel_main_issues_id,Main issues,CMI01,Attitude,Attitude,,FALSE,FALSE,FALSE
+42112,2,counsel_main_issues_id,Main issues,CMI02,Neurodevelopmental Disorders,Neurodevelopmental Disorders,,FALSE,FALSE,FALSE
+42113,3,counsel_main_issues_id,Main issues,CMI03,Depressive Disorders,Depressive Disorders,,FALSE,FALSE,FALSE
+42114,4,counsel_main_issues_id,Main issues,CMI04,Anxiety Disorders,Anxiety Disorders,,FALSE,FALSE,FALSE
+42115,5,counsel_main_issues_id,Main issues,CMI05,Feeding and Eating Disorders,Feeding and Eating Disorders,,FALSE,FALSE,FALSE
+42116,6,counsel_main_issues_id,Main issues,CMI06,Elimination Disorders,Elimination Disorders,,FALSE,FALSE,FALSE
+42117,7,counsel_main_issues_id,Main issues,CMI07,Gender Dysphoria,Gender Dysphoria,,FALSE,FALSE,FALSE
+42118,8,counsel_main_issues_id,Main issues,CMI08,Sexual Dysfunctions,Sexual Dysfunctions,,FALSE,FALSE,FALSE
+42119,9,counsel_main_issues_id,Main issues,CMI09,Sleep-Wake Disorders,Sleep-Wake Disorders,,FALSE,FALSE,FALSE
+42120,10,counsel_main_issues_id,Main issues,CMI10,Dissociative Disorders,Dissociative Disorders,,FALSE,FALSE,FALSE
+42121,11,counsel_main_issues_id,Main issues,CMI11,Neurocognitive Disorders,Neurocognitive Disorders,,FALSE,FALSE,FALSE
+42122,12,counsel_main_issues_id,Main issues,CMI12,Personality Disorders,Personality Disorders,,FALSE,FALSE,FALSE
+42123,13,counsel_main_issues_id,Main issues,CMI13,Paraphilic Disorders,Paraphilic Disorders,,FALSE,FALSE,FALSE
+42124,14,counsel_main_issues_id,Main issues,CMI14,Bipolar and Related Disorders,Bipolar and Related Disorders,,FALSE,FALSE,FALSE
+42125,15,counsel_main_issues_id,Main issues,CMI15,Other Mental Disorders,Other Mental Disorders,,FALSE,FALSE,FALSE
+42126,16,counsel_main_issues_id,Main issues,CMI16,Schizophrenia Spectrum and Other Psychotic Disorders,Schizophrenia Spectrum and Other Psychotic Disorders,,FALSE,FALSE,FALSE
+42127,17,counsel_main_issues_id,Main issues,CMI17,Obsessive-Compulsive and Related Disorders,Obsessive-Compulsive and Related Disorders,,FALSE,FALSE,FALSE
+42128,18,counsel_main_issues_id,Main issues,CMI18,Trauma- and Stressor-Related Disorders,Trauma- and Stressor-Related Disorders,,FALSE,FALSE,FALSE
+42129,19,counsel_main_issues_id,Main issues,CMI19,Somatic Symptom and Related Disorders,Somatic Symptom and Related Disorders,,FALSE,FALSE,FALSE
+42130,20,counsel_main_issues_id,Main issues,CMI20,"Disruptive, Impulse-Control, and Conduct Disorders","Disruptive, Impulse-Control, and Conduct Disorders",,FALSE,FALSE,FALSE
+42131,21,counsel_main_issues_id,Main issues,CMI21,Substance-Related and Addictive Disorders,Substance-Related and Addictive Disorders,,FALSE,FALSE,FALSE
+42132,22,counsel_main_issues_id,Main issues,CMI22,Medication-Induced Movement Disorders and Other Adverse Effects of Medication,Medication-Induced Movement Disorders and Other Adverse Effects of Medication,,FALSE,FALSE,FALSE
+42133,23,counsel_main_issues_id,Main issues,CMI23,Other Conditions That May Be a Focus of Clinical Attention,Other Conditions That May Be a Focus of Clinical Attention,,FALSE,FALSE,FALSE
+42134,1,counsel_underly_issues_id,Underlying issues,CUI01,Abandonment issues,Abandonment issues,,FALSE,FALSE,FALSE
+42135,2,counsel_underly_issues_id,Underlying issues,CUI02,Academic concerns,Academic concerns,,FALSE,FALSE,FALSE
+42136,3,counsel_underly_issues_id,Underlying issues,CUI03,Adoption and foster care issue,Adoption and foster care issue,,FALSE,FALSE,FALSE
+42137,4,counsel_underly_issues_id,Underlying issues,CUI04,Anxiety,Anxiety,,FALSE,FALSE,FALSE
+42138,5,counsel_underly_issues_id,Underlying issues,CUI05,Health,Health,,FALSE,FALSE,FALSE
+42139,6,counsel_underly_issues_id,Underlying issues,CUI06,Blended family issues,Blended family issues,,FALSE,FALSE,FALSE
+42140,7,counsel_underly_issues_id,Underlying issues,CUI07,Bullying,Bullying,,FALSE,FALSE,FALSE
+42141,8,counsel_underly_issues_id,Underlying issues,CUI08,Child neglect,Child neglect,,FALSE,FALSE,FALSE
+42142,9,counsel_underly_issues_id,Underlying issues,CUI09,Child abuse,Child abuse,,FALSE,FALSE,FALSE
+42143,10,counsel_underly_issues_id,Underlying issues,CUI10,Depression,Depression,,FALSE,FALSE,FALSE
+42144,11,counsel_underly_issues_id,Underlying issues,CUI11,Disruptive mood dysregulation,Disruptive mood dysregulation,,FALSE,FALSE,FALSE
+42145,12,counsel_underly_issues_id,Underlying issues,CUI12,"Family issues (divorce, separation)","Family issues (divorce, separation)",,FALSE,FALSE,FALSE
+42146,13,counsel_underly_issues_id,Underlying issues,CUI13,Sickness,Sickness,,FALSE,FALSE,FALSE
+42147,14,counsel_underly_issues_id,Underlying issues,CUI14,Intellectual disability,Intellectual disability,,FALSE,FALSE,FALSE
+42148,15,counsel_underly_issues_id,Underlying issues,CUI15,Oppositional and defiant behavior (odd),Oppositional and defiant behavior (odd),,FALSE,FALSE,FALSE
+42149,16,counsel_underly_issues_id,Underlying issues,CUI16,self-harm,self-harm,,FALSE,FALSE,FALSE
+42150,17,counsel_underly_issues_id,Underlying issues,CUI17,sibling issue,sibling issue,,FALSE,FALSE,FALSE
+42151,18,counsel_underly_issues_id,Underlying issues,CUI18,others,others,,FALSE,FALSE,FALSE
+42152,1,counsel_qualification_id,Qualification,CQPH,PhD,PhD,,FALSE,FALSE,FALSE
+42153,2,counsel_qualification_id,Qualification,CQMA,Masters,Masters,,FALSE,FALSE,FALSE
+42154,3,counsel_qualification_id,Qualification,CQDE,Degree,Degree,,FALSE,FALSE,FALSE
+42155,4,counsel_qualification_id,Qualification,CQDI,Diploma,Diploma,,FALSE,FALSE,FALSE
+42156,5,counsel_qualification_id,Qualification,CQCT,Certificate,Certificate,,FALSE,FALSE,FALSE
+42157,1,counsel_services_id,Counselling services,CSVPT,Play therapy,Play therapy,,FALSE,FALSE,FALSE
+42158,2,counsel_services_id,Counselling services,CSVAT,Art therapy,Art therapy,,FALSE,FALSE,FALSE
+42159,3,counsel_services_id,Counselling services,CSVCT,Child Centered Therapy,Child Centered Therapy,,FALSE,FALSE,FALSE
+42160,4,counsel_services_id,Counselling services,CSVBT,Behavior therapy,Behavior therapy,,FALSE,FALSE,FALSE
+42161,5,counsel_services_id,Counselling services,CSVCB,Cognitive behavioral therapy,Cognitive behavioral therapy,,FALSE,FALSE,FALSE
+42162,6,counsel_services_id,Counselling services,CSVOT,Others,Others,,FALSE,FALSE,FALSE
+42163,1,counsel_cost_id,Counselling cost,CCSTF,Free,Free,,FALSE,FALSE,FALSE
+42164,2,counsel_cost_id,Counselling cost,CCSTP,Paid,Paid,,FALSE,FALSE,FALSE
+42165,1,counsel_amount_id,Counselling amount,CS2K,"Ksh. 2,000","Ksh. 2,000",,FALSE,FALSE,FALSE
+42166,2,counsel_amount_id,Counselling amount,CS4K,"Ksh. 4,000","Ksh. 4,000",,FALSE,FALSE,FALSE
+42167,3,counsel_amount_id,Counselling amount,CS6K,"Ksh. 6,000","Ksh. 6,000",,FALSE,FALSE,FALSE
+42168,4,counsel_amount_id,Counselling amount,CS8K,"Ksh. 8,000","Ksh. 8,000",,FALSE,FALSE,FALSE
+42169,5,counsel_amount_id,Counselling amount,CS10K,"Ksh. 10,000","Ksh. 10,000",,FALSE,FALSE,FALSE
+42170,6,counsel_amount_id,Counselling amount,CS12K,"Ksh. 12,000","Ksh. 12,000",,FALSE,FALSE,FALSE
+42171,7,counsel_amount_id,Counselling amount,CS14K,"Ksh. 14,000","Ksh. 14,000",,FALSE,FALSE,FALSE
+42172,8,counsel_amount_id,Counselling amount,CS16K,"Ksh. 16,000","Ksh. 16,000",,FALSE,FALSE,FALSE
+42173,1,court_reason_id,Court reason,CRCW,As a child witness,As a child witness,,FALSE,FALSE,FALSE
+42174,2,court_reason_id,Court reason,CRHW,Hostile witness,Hostile witness,,FALSE,FALSE,FALSE
+42175,3,court_reason_id,Court reason,CRPE,Perpetrator,Perpetrator,,FALSE,FALSE,FALSE
+42176,1,health_condition_id,Health Condition,HCAH,Appears healthy,Appears healthy,,FALSE,FALSE,FALSE
+42177,2,health_condition_id,Health Condition,HCAN,Appears normal,Appears normal,,FALSE,FALSE,FALSE
+42178,3,health_condition_id,Health Condition,HCAC,Appears challenged,Appears challenged,,FALSE,FALSE,FALSE
+42179,4,health_condition_id,Health Condition,HCCV,Challenged verified,Challenged verified,,FALSE,FALSE,FALSE
+42180,1,court_services_id,Court services,CSII,Interpreter,Interpreter,,FALSE,FALSE,FALSE
+42181,2,court_services_id,Court services,CSSL,Sign language interpreteR,Sign language interpreteR,,FALSE,FALSE,FALSE
+42182,3,court_services_id,Court services,CSAD,Assistive devices,Assistive devices,,FALSE,FALSE,FALSE
+42183,4,court_services_id,Court services,CSPT,Pre-trial,Pre-trial,,FALSE,FALSE,FALSE
+42184,5,court_session_id,Court session,CSEPH,Physical,Physical,,FALSE,FALSE,FALSE
+42185,6,court_session_id,Court session,CSEVT,Virtual,Virtual,,FALSE,FALSE,FALSE
+42186,1,court_session_type_id,Court session type,CSTCM,Camera,Camera,,FALSE,FALSE,FALSE
+42187,2,court_session_type_id,Court session type,CSTOC,Open court,Open court,,FALSE,FALSE,FALSE
+42188,3,court_session_type_id,Court session type,CSTRM,At the remand,At the remand,,FALSE,FALSE,FALSE
+42189,4,court_session_type_id,Court session type,CSTMC,Mobile court,Mobile court,,FALSE,FALSE,FALSE
+42190,1,court_recommend_services_id,Court recommend services,CRSCO,Counseling,Counseling,,FALSE,FALSE,FALSE
+42191,2,court_recommend_services_id,Court recommend services,CRSMC,Medical care,Medical care,,FALSE,FALSE,FALSE
+42192,3,court_recommend_services_id,Court recommend services,CRSAA,Age assessment,Age assessment,,FALSE,FALSE,FALSE
+42193,4,court_recommend_services_id,Court recommend services,CRSOT,Other,Other,,FALSE,FALSE,FALSE
+42194,1,si_learning_materials_id,SI learning materials,SLMTB,Text Books,Text Books,,FALSE,FALSE,FALSE
+42195,2,si_learning_materials_id,SI learning materials,SLMEB,Exercise books,Exercise books,,FALSE,FALSE,FALSE
+42196,3,si_learning_materials_id,SI learning materials,SLMPN,Pens,Pens,,FALSE,FALSE,FALSE
+42197,4,si_learning_materials_id,SI learning materials,SLMPE,Pencils,Pencils,,FALSE,FALSE,FALSE
+42198,5,si_learning_materials_id,SI learning materials,SLMGS,Geometrical set,Geometrical set,,FALSE,FALSE,FALSE
+42199,6,si_learning_materials_id,SI learning materials,SLMUN,Uniform,Uniform,,FALSE,FALSE,FALSE
+42200,7,si_learning_materials_id,SI learning materials,SLMTE,Training equipment,Training equipment,,FALSE,FALSE,FALSE
+42201,8,si_learning_materials_id,SI learning materials,SLMOT,Others,Others,,FALSE,FALSE,FALSE
+42202,1,exams_bodies_id,SI exam bodies,EKEYA,KEYA,KEYA,,FALSE,FALSE,FALSE
+42203,2,exams_bodies_id,SI exam bodies,EKPSEA,KPSEA,KPSEA,,FALSE,FALSE,FALSE
+42204,3,exams_bodies_id,SI exam bodies,EKMYA,KMYA,KMYA,,FALSE,FALSE,FALSE
+42205,4,exams_bodies_id,SI exam bodies,EKCBE,KCBE,KCBE,,FALSE,FALSE,FALSE
+42206,5,exams_bodies_id,SI exam bodies,EKCPE,KCPE,KCPE,,FALSE,FALSE,FALSE
+42207,6,exams_bodies_id,SI exam bodies,EKCSE,KCSE,KCSE,,FALSE,FALSE,FALSE
+42208,1,si_lit_skills_id,SI Literacy skills,SLSRE,Reading,Reading,,FALSE,FALSE,FALSE
+42209,2,si_lit_skills_id,SI Literacy skills,SLSWR,Writing,Writing,,FALSE,FALSE,FALSE
+42210,3,si_lit_skills_id,SI Literacy skills,SLSNU,Numeracy,Numeracy,,FALSE,FALSE,FALSE
+42211,4,si_lit_skills_id,SI Literacy skills,SLSCO,Computer,Computer,,FALSE,FALSE,FALSE
+42212,1,cbc_skills_level_id,SI Skills levels,SSLBE,Below expectation,Below expectation,,FALSE,FALSE,FALSE
+42213,2,cbc_skills_level_id,SI Skills levels,SSLAE,Approaching expectation,Approaching expectation,,FALSE,FALSE,FALSE
+42214,3,cbc_skills_level_id,SI Skills levels,SSLME,Meet expectation,Meet expectation,,FALSE,FALSE,FALSE
+42215,4,cbc_skills_level_id,SI Skills levels,SSLEE,Exceed Expectation,Exceed Expectation,,FALSE,FALSE,FALSE
+42216,1,si_life_skills_id,SI Life skills,SLSPH,Personal hygiene,Personal hygiene,,FALSE,FALSE,FALSE
+42217,2,si_life_skills_id,SI Life skills,SLSEC,Environmental  Cleanliness,Environmental  Cleanliness,,FALSE,FALSE,FALSE
+42218,3,si_life_skills_id,SI Life skills,SLSPS,Problem solving,Problem solving,,FALSE,FALSE,FALSE
+42219,4,si_life_skills_id,SI Life skills,SLSIS,Interpersonal Skills,Interpersonal Skills,,FALSE,FALSE,FALSE
+42220,5,si_life_skills_id,SI Life skills,SLSOS,Organization skills,Organization skills,,FALSE,FALSE,FALSE
+42221,6,si_life_skills_id,SI Life skills,SLSPE,Personal Etiquette,Personal Etiquette,,FALSE,FALSE,FALSE
+42222,7,si_life_skills_id,SI Life skills,SLSOT,Other,Other,,FALSE,FALSE,FALSE
+42223,1,si_spiritual_skills,SI Spiritual skills,SSSIS,Islamic,Islamic,,FALSE,FALSE,FALSE
+42224,2,si_spiritual_skills,SI Spiritual skills,SSSCH,Christian,Christian,,FALSE,FALSE,FALSE
+42225,3,si_spiritual_skills,SI Spiritual skills,SSSOT,Others,Others,,FALSE,FALSE,FALSE
+42226,1,si_cocurricular_skills,SI co-curricular skills,SCCGS,"Games and sports  (Football, Swimming, Netball e.t.c)",Games and sports,,FALSE,FALSE,FALSE
+42227,2,si_cocurricular_skills,SI co-curricular skills,SCCMD,"Music and drama (Poetry, Music, Instrumental etc)",Music and drama,,FALSE,FALSE,FALSE
+42228,3,si_cocurricular_skills,SI co-curricular skills,SCCOT,Others,Others,,FALSE,FALSE,FALSE
+42229,1,si_examiner_id,SI examiner,EKNEC,KNEC,KNEC,,FALSE,FALSE,FALSE
+42230,2,si_examiner_id,SI examiner,ETVET,TVET,TVET,,FALSE,FALSE,FALSE
+42231,3,si_examiner_id,SI examiner,ENITA,NITA,NITA,,FALSE,FALSE,FALSE
+42232,4,si_examiner_id,SI examiner,EOTH,Others,Others,,FALSE,FALSE,FALSE
+42233,1,si_course_type_id,SI course types,SCTVO,Vocational,Vocational,,FALSE,FALSE,FALSE
+42234,2,si_course_type_id,SI course types,SCTPR,Proficiency,Proficiency,,FALSE,FALSE,FALSE
+42235,1,si_vocational_course_id,SI vocational course,SVC01,Electrical and wireman,Electrical and wireman,,FALSE,FALSE,FALSE
+42236,2,si_vocational_course_id,SI vocational course,SVC02,Tailoring and dressmaking,Tailoring and dressmaking,,FALSE,FALSE,FALSE
+42237,3,si_vocational_course_id,SI vocational course,SVC03,Motor vehicle and Mechanic,Motor vehicle and Mechanic,,FALSE,FALSE,FALSE
+42238,4,si_vocational_course_id,SI vocational course,SVC04,Plumbing and pipe fitters,Plumbing and pipe fitters,,FALSE,FALSE,FALSE
+42239,5,si_vocational_course_id,SI vocational course,SVC05,Carpentry and joinery,Carpentry and joinery,,FALSE,FALSE,FALSE
+42240,6,si_vocational_course_id,SI vocational course,SVC06,Masonry,Masonry,,FALSE,FALSE,FALSE
+42241,7,si_vocational_course_id,SI vocational course,SVC07,Shoe making and leather work,Shoe making and leather work,,FALSE,FALSE,FALSE
+42242,8,si_vocational_course_id,SI vocational course,SVC08,Beauty and hairdressing,Beauty and hairdressing,,FALSE,FALSE,FALSE
+42243,9,si_vocational_course_id,SI vocational course,SVC09,Barbery,Barbery,,FALSE,FALSE,FALSE
+42244,10,si_vocational_course_id,SI vocational course,SVC10,Solar installation and repair,Solar installation and repair,,FALSE,FALSE,FALSE
+42245,11,si_vocational_course_id,SI vocational course,SVC11,Others,Others,,FALSE,FALSE,FALSE
+42246,1,si_proficiency_course_id,SI Proficiency course,SPC01,Bakery and confectionary,Bakery and confectionary,,FALSE,FALSE,FALSE
+42247,2,si_proficiency_course_id,SI Proficiency course,SPC02,Poultry,Poultry,,FALSE,FALSE,FALSE
+42248,3,si_proficiency_course_id,SI Proficiency course,SPC03,Agriculture,Agriculture,,FALSE,FALSE,FALSE
+42249,4,si_proficiency_course_id,SI Proficiency course,SPC04,Terrace laying,Terrace laying,,FALSE,FALSE,FALSE
+42250,5,si_proficiency_course_id,SI Proficiency course,SPC05,Nursery management,Nursery management,,FALSE,FALSE,FALSE
+42251,6,si_proficiency_course_id,SI Proficiency course,SPC06,Puncture making and repair,Puncture making and repair,,FALSE,FALSE,FALSE
+42252,7,si_proficiency_course_id,SI Proficiency course,SPC07,Wheel alignment,Wheel alignment,,FALSE,FALSE,FALSE
+42253,8,si_proficiency_course_id,SI Proficiency course,SPC08,Bead making,Bead making,,FALSE,FALSE,FALSE
+42254,9,si_proficiency_course_id,SI Proficiency course,SPC09,Others,Others,,FALSE,FALSE,FALSE
+42255,1,si_course_grade_id,Si course grades,SCG3,Grade III,Grade III,,FALSE,FALSE,FALSE
+42256,2,si_course_grade_id,Si course grades,SCG2,Grade II,Grade II,,FALSE,FALSE,FALSE
+42257,3,si_course_grade_id,Si course grades,SCG1,Grade I,Grade I,,FALSE,FALSE,FALSE
+42258,1,si_exam_results_id,SI exam results,SERPA,Pass,Pass,,FALSE,FALSE,FALSE
+42259,2,si_exam_results_id,SI exam results,SERFA,Fail,Fail,,FALSE,FALSE,FALSE
+42260,1,si_education_level,SI education level,SIELC,Class,Class,,FALSE,FALSE,FALSE
+42261,2,si_education_level,SI education level,SIELG,Grade,Grade,,FALSE,FALSE,FALSE
+42262,3,si_education_level,SI education level,SIELF,Form,Form,,FALSE,FALSE,FALSE
+42263,1,ear_acceptance_id,EAR acceptance,EARKA,Keen to Accept,Keen to Accept,,FALSE,FALSE,FALSE
+42264,2,ear_acceptance_id,EAR acceptance,EARAC,Accept,Accept,,FALSE,FALSE,FALSE
+42265,3,ear_acceptance_id,EAR acceptance,EARNR,Not Ready to Accept but there is a Possibility to Accept,Not Ready to Accept but there is a Possibility to Accept,,FALSE,FALSE,FALSE
+42266,4,ear_acceptance_id,EAR acceptance,EARRA,Refuse to Accept,Refuse to Accept,,FALSE,FALSE,FALSE
+42267,1,ear_tosi_id,Visit SI,SIVC,Come to the Institution,Come to the Institution,,FALSE,FALSE,FALSE
+42268,2,ear_tosi_id,Visit SI,SIVN,Not Come,Not Come,,FALSE,FALSE,FALSE
+42269,3,ear_tosi_id,Visit SI,SIVP,Pending,Pending,,FALSE,FALSE,FALSE
+42270,1,ear_relatives_cond_id,EAR Relatives,ERRMD,Mental disease,Mental disease,,FALSE,FALSE,FALSE
+42271,2,ear_relatives_cond_id,EAR Relatives,ERRDP,Deviant personality,Deviant personality,,FALSE,FALSE,FALSE
+42272,3,ear_relatives_cond_id,EAR Relatives,ERRAA,Alcohol and drug addiction,Alcohol and drug addiction,,FALSE,FALSE,FALSE
+42273,4,ear_relatives_cond_id,EAR Relatives,ERRCR,Criminal,Criminal,,FALSE,FALSE,FALSE
+42274,5,ear_relatives_cond_id,EAR Relatives,ERROT,Others,Others,,FALSE,FALSE,FALSE
+42275,1,ear_appropriate_id,EAR appropriate,EARAP,Appropriate,Appropriate,,FALSE,FALSE,FALSE
+42276,2,ear_appropriate_id,EAR appropriate,EARNA,Not Appropriate,Not Appropriate,,FALSE,FALSE,FALSE
+42277,3,ear_appropriate_id,EAR appropriate,EARPE,Pending,Pending,,FALSE,FALSE,FALSE
+42278,1,si_conference_loc_id,Case conference location,CCLCH,Child’s Home,Child’s Home,,FALSE,FALSE,FALSE
+42279,2,si_conference_loc_id,Case conference location,CCLCO,Children’s Office,Children’s Office,,FALSE,FALSE,FALSE
+42280,3,si_conference_loc_id,Case conference location,CCLOT,Other,Other,,FALSE,FALSE,FALSE
+42281,1,si_conference_aim_id,Case conference aim,CCAAS,During assessment,During assessment,,FALSE,FALSE,FALSE
+42282,2,si_conference_aim_id,Case conference aim,CCARM,Routine monitoring,Routine monitoring,,FALSE,FALSE,FALSE
+42283,3,si_conference_aim_id,Case conference aim,CCASU,Support,Support,,FALSE,FALSE,FALSE
+42284,4,si_holding_place_id,Holding places,HPCRC,Rescue centre,Rescue centre,,FALSE,FALSE,FALSE
+42285,1,si_support_docs_id,SI support documents,SIDBC,Birth certificate,Birth certificate,,FALSE,FALSE,FALSE
+42286,2,si_support_docs_id,SI support documents,SIDAA,Age assessment,Age assessment,,FALSE,FALSE,FALSE
+42287,3,si_support_docs_id,SI support documents,SIDBN,Birth Notification,Birth Notification,,FALSE,FALSE,FALSE
+42288,1,si_approval_status_id,SI Vacancy approval,RVAA,Approved,Approved,,FALSE,FALSE,FALSE
+42289,2,si_approval_status_id,SI Vacancy approval,RVAR,Rejected,Rejected,,FALSE,FALSE,FALSE
+42290,3,si_approval_status_id,SI Vacancy approval,RVAD,Declined,Declined,,FALSE,FALSE,FALSE
+42291,1,si_court_orders_id,Court orders,CORES,Residence,Residence,,FALSE,FALSE,FALSE
+42292,2,si_court_orders_id,Court orders,COACC,Access,Access,,FALSE,FALSE,FALSE
+42293,3,si_court_orders_id,Court orders,COEXC,Exclusion,Exclusion,,FALSE,FALSE,FALSE
+42294,4,si_court_orders_id,Court orders,CODIS,Discharge,Discharge,,FALSE,FALSE,FALSE
+42295,5,si_court_orders_id,Court orders,COCHA,Child assessment,Child assessment,,FALSE,FALSE,FALSE
+42296,6,si_court_orders_id,Court orders,COFAS,Family assistance,Family assistance,,FALSE,FALSE,FALSE
+42297,7,si_court_orders_id,Court orders,COWAR,Wardship,Wardship,,FALSE,FALSE,FALSE
+42298,8,si_court_orders_id,Court orders,COPRO,Production,Production,,FALSE,FALSE,FALSE
+42299,9,si_court_orders_id,Court orders,COPDA,Protection for children involved in drug abuse,Protection for children involved in drug abuse,,FALSE,FALSE,FALSE
+42300,10,si_court_orders_id,Court orders,COPVA,Protection for children victims of ideological radicalization,Protection for children victims of ideological radicalization,,FALSE,FALSE,FALSE
+42301,11,si_court_orders_id,Court orders,COPCG,Protection for children in criminal gangs,Protection for children in criminal gangs,,FALSE,FALSE,FALSE
+42302,12,si_court_orders_id,Court orders,CONIT,Non-interference,Non-interference,,FALSE,FALSE,FALSE
+42303,13,si_court_orders_id,Court orders,COSUP,Supervision,Supervision,,FALSE,FALSE,FALSE
+42304,14,si_court_orders_id,Court orders,CODIV,Diversion,Diversion,,FALSE,FALSE,FALSE
+42305,15,si_court_orders_id,Court orders,COMAI,Maintenance,Maintenance,,FALSE,FALSE,FALSE
+42306,16,si_court_orders_id,Court orders,COFGC,Family group conference,Family group conference,,FALSE,FALSE,FALSE
+42307,17,si_court_orders_id,Court orders,COCRS,Committal to Rehabilitation School,Committal to Rehabilitation School,,FALSE,FALSE,FALSE
+42308,18,si_court_orders_id,Court orders,COCRC,Committal to Rescue Centre,Committal to Rescue Centre,,FALSE,FALSE,FALSE
+42309,19,si_court_orders_id,Court orders,CODRC,Committal to Drug Rehabilitation Centre,Committal to Drug Rehabilitation Centre,,FALSE,FALSE,FALSE
+42310,20,si_court_orders_id,Court orders,COCFP,Committal to Fit Person,Committal to Fit Person,,FALSE,FALSE,FALSE
+42311,21,si_court_orders_id,Court orders,COBOS,Committal to Borstal,Committal to Borstal,,FALSE,FALSE,FALSE
+42312,22,si_court_orders_id,Court orders,COPHO,Committal to Probation Hostel,Committal to Probation Hostel,,FALSE,FALSE,FALSE
+42313,23,si_court_orders_id,Court orders,COPRB,Probation,Probation,,FALSE,FALSE,FALSE
+42314,24,si_court_orders_id,Court orders,COCOS,Community service,Community service,,FALSE,FALSE,FALSE
+42315,25,si_court_orders_id,Court orders,COREJ,Restorative justice,Restorative justice,,FALSE,FALSE,FALSE
+42316,26,si_court_orders_id,Court orders,COPFC,"Pay fine, compensation, cost","Pay fine, compensation, cost",,FALSE,FALSE,FALSE
+42317,27,si_court_orders_id,Court orders,COSGB,Security for his/her good behavior,Security for his/her good behavior,,FALSE,FALSE,FALSE
+42318,28,si_court_orders_id,Court orders,CONCM,Nullification of child marriage order,Nullification of child marriage order,,FALSE,FALSE,FALSE
+42319,29,si_court_orders_id,Court orders,CODOC,Discharge of care,Discharge of care,,FALSE,FALSE,FALSE
+42320,30,si_court_orders_id,Court orders,COCOR,Children officer’s report,Children officer’s report,,FALSE,FALSE,FALSE
+42321,31,si_court_orders_id,Court orders,COPOR,Probation officer’s report,Probation officer’s report,,FALSE,FALSE,FALSE
+42322,32,si_court_orders_id,Court orders,COAOR,Authorized officer’s report,Authorized officer’s report,,FALSE,FALSE,FALSE
+42323,33,si_court_orders_id,Court orders,COMOR,Medical officer’s report,Medical officer’s report,,FALSE,FALSE,FALSE
+42324,34,si_court_orders_id,Court orders,COPRA,Professional advice,Professional advice,,FALSE,FALSE,FALSE
+42325,35,si_court_orders_id,Court orders,COGUA,Guardianship,Guardianship,,FALSE,FALSE,FALSE
+42326,43,si_court_orders_id,Court orders,COOLO,Other lawful orders (Specify),Other lawful orders,,FALSE,FALSE,FALSE
+42327,5,si_holding_place_id,Holding places,HPPHF,Health Facility,Health Facility,,FALSE,FALSE,FALSE
+42328,6,si_holding_place_id,Holding places,HPPFP,Fit Person,Fit Person,,FALSE,FALSE,FALSE
+42329,1,co_designation_id,CO Designation,CODSC,Secretary of Children's Services,Secretary of Children's Services,,FALSE,FALSE,FALSE
+42330,2,co_designation_id,CO Designation,CODDR,Director of Children's Services,Director of Children's Services,,FALSE,FALSE,FALSE
+42331,3,co_designation_id,CO Designation,CODAD,Assistant Director of Children's Services,Assistant Director of Children's Services,,FALSE,FALSE,FALSE
+42332,4,co_designation_id,CO Designation,CODPC,Principal Children's Officer,Principal Children's Officer,,FALSE,FALSE,FALSE
+42333,5,co_designation_id,CO Designation,CODSO,Senior Children's Officer,Senior Children's Officer,,FALSE,FALSE,FALSE
+42334,6,co_designation_id,CO Designation,CODC1,Children Officer I,Children Officer I,,FALSE,FALSE,FALSE
+42335,7,co_designation_id,CO Designation,CODC2,Children Officer II,Children Officer II,,FALSE,FALSE,FALSE
+42336,8,co_designation_id,CO Designation,CODSA,Senior Children's Assistant,Senior Children's Assistant,,FALSE,FALSE,FALSE
+42337,9,co_designation_id,CO Designation,CODA3,Children's Assistant I,Children's Assistant I,,FALSE,FALSE,FALSE
+42338,10,co_designation_id,CO Designation,CODA2,Children's Assistant II,Children's Assistant II,,FALSE,FALSE,FALSE
+42339,11,co_designation_id,CO Designation,COSA3,Children's Assistant III,Children's Assistant III,,FALSE,FALSE,FALSE
+42340,36,si_court_orders_id,Court orders,COPCC,Provisional Child Care Order,Provisional Child Care Order,,FALSE,FALSE,FALSE
+42341,37,si_court_orders_id,Court orders,COEOC,Extension of Committal,Extension of Committal,,FALSE,FALSE,FALSE
+42342,38,si_court_orders_id,Court orders,COROO,Revocation Order,Revocation Order,,FALSE,FALSE,FALSE
+42343,39,si_court_orders_id,Court orders,COREU,Reunification,Reunification,,FALSE,FALSE,FALSE
+42344,40,si_court_orders_id,Court orders,COCUO,Custody Order,Custody Order,,FALSE,FALSE,FALSE
+42345,41,si_court_orders_id,Court orders,COCAO,Care Order,Care Order,,FALSE,FALSE,FALSE
+42346,42,si_court_orders_id,Court orders,COQCO,Qualified Counsellor,Qualified Counsellor,,FALSE,FALSE,FALSE
+42347,1,ac_toilet_type_id,Toilet type,TOTPL,Pit latrine,Pit latrine,,FALSE,FALSE,FALSE
+42348,2,ac_toilet_type_id,Toilet type,TOTFT,Flash Toilet,Flash Toilet,,FALSE,FALSE,FALSE
+42349,3,ac_toilet_type_id,Toilet type,TOVPL,Ventilated Improved pit latrine,Ventilated Improved pit latrine,,FALSE,FALSE,FALSE
+42350,4,ac_toilet_type_id,Toilet type,TOTOT,Others,Others,,FALSE,FALSE,FALSE
+42351,1,ac_water_source_id,Water source,WSTAP,Tap,Tap,,FALSE,FALSE,FALSE
+42352,3,ac_water_source_id,Water source,WSWEL,Wells,Wells,,FALSE,FALSE,FALSE
+42353,4,ac_water_source_id,Water source,WSOTH,Others,Others,,FALSE,FALSE,FALSE
+42354,1,ac_house_type_id,House type,HTPER,Permanent,Permanent,,FALSE,FALSE,FALSE
+42355,2,ac_house_type_id,House type,HTSPE,Semi-permanent,Semi-permanent,,FALSE,FALSE,FALSE
+42356,3,ac_house_type_id,House type,HSETH,Eartherned,Eartherned,,FALSE,FALSE,FALSE
+42357,4,ac_house_type_id,House type,HSTMP,Temporary,Temporary,,FALSE,FALSE,FALSE
+42358,1,ac_house_rooms,House rooms no.,HR12R,1 - 2 rooms,1 - 2 rooms,,FALSE,FALSE,FALSE
+42359,2,ac_house_rooms,House rooms no.,HR34R,3 - 4 rooms,3 - 4 rooms,,FALSE,FALSE,FALSE
+42360,3,ac_house_rooms,House rooms no.,HROTH,Others,Others,,FALSE,FALSE,FALSE
+42361,1,gmp_ratings_id,GMP ratings,GMPG,Good,Good,,FALSE,FALSE,FALSE
+42362,2,gmp_ratings_id,GMP ratings,GMPM,Moderate,Moderate,,FALSE,FALSE,FALSE
+42363,3,gmp_ratings_id,GMP ratings,GMPP,Poor,Poor,,FALSE,FALSE,FALSE
+42364,1,ac_gabbage_disp_id,Gabbage disposal,GDRPT,Rubbish pit,Rubbish pit,,FALSE,FALSE,FALSE
+42365,2,ac_gabbage_disp_id,Gabbage disposal,GDGC,Garbage collection,Garbage collection,,FALSE,FALSE,FALSE
+42366,3,ac_gabbage_disp_id,Gabbage disposal,GDNO,None,None,,FALSE,FALSE,FALSE
+42367,1,ac_school_access_means_id,School access,SAWAL,Walking,Walking,,FALSE,FALSE,FALSE
+42368,2,ac_school_access_means_id,School access,SADRI,Driving,Driving,,FALSE,FALSE,FALSE
+42369,3,ac_school_access_means_id,School access,SACYC,Cycling,Cycling,,FALSE,FALSE,FALSE
+42370,4,ac_school_access_means_id,School access,SAOTH,Others,Others,,FALSE,FALSE,FALSE
+42371,1,ac_land_ownership_id,Land ownership,LOOWN,Owned,Owned,,FALSE,FALSE,FALSE
+42372,2,ac_land_ownership_id,Land ownership,LOREN,Rented,Rented,,FALSE,FALSE,FALSE
+42373,3,ac_land_ownership_id,Land ownership,LOLEA,Leased,Leased,,FALSE,FALSE,FALSE
+42374,4,ac_land_ownership_id,Land ownership,LOSQU,Squatter,Squatter,,FALSE,FALSE,FALSE
+42375,5,ac_land_ownership_id,Land ownership,LOOTH,Other,Other,,FALSE,FALSE,FALSE
+42376,3,attachment_assessment_id,Attachment assessment,FACHM,Child and mentor,Child and mentor,,FALSE,FALSE,FALSE
+42377,1,local_leader_id,Local leader,LLCHI,Chief,Chief,,FALSE,FALSE,FALSE
+42378,2,local_leader_id,Local leader,LLACH,Assistant Chief,Assistant Chief,,FALSE,FALSE,FALSE
+42379,3,local_leader_id,Local leader,LLVEL,Village elder,Village elder,,FALSE,FALSE,FALSE
+42380,4,local_leader_id,Local leader,LLREL,Religious leaders,Religious leaders,,FALSE,FALSE,FALSE
+42381,5,local_leader_id,Local leader,LLNYK,Nyumba Kumi,Nyumba Kumi,,FALSE,FALSE,FALSE
+42382,6,local_leader_id,Local leader,LLOPL,Opinion leaders,Opinion leaders,,FALSE,FALSE,FALSE
+42383,7,local_leader_id,Local leader,LLOTH,Others,Others,,FALSE,FALSE,FALSE
+42384,1,ac_support_id,Support,STECE,Economic empowerment,Economic empowerment,,FALSE,FALSE,FALSE
+42385,2,ac_support_id,Support,STPSS,Psychosocial support,Psychosocial support,,FALSE,FALSE,FALSE
+42386,3,ac_support_id,Support,STMES,Medical support,Medical support,,FALSE,FALSE,FALSE
+42387,4,ac_support_id,Support,STBUR,Bursaries,Bursaries,,FALSE,FALSE,FALSE
+42388,5,ac_support_id,Support,STSCH,Scholarship,Scholarship,,FALSE,FALSE,FALSE
+42389,6,ac_support_id,Support,STASG,Assistive devices Linking to support groups,Assistive devices Linking to support groups,,FALSE,FALSE,FALSE
+42390,7,ac_support_id,Support,STOTH,Others,Others,,FALSE,FALSE,FALSE
+42391,2,escape_mode_id,Escape mode,ESMDE,Deception,Deception,,FALSE,FALSE,FALSE
+42392,3,escape_mode_id,Escape mode,ESMFT,Failure to Return,Failure to Return,,FALSE,FALSE,FALSE
+42393,4,escape_mode_id,Escape mode,ESMBO,Break Out,Break Out,,FALSE,FALSE,FALSE
+42394,5,escape_mode_id,Escape mode,ESMBU,Burst Out,Burst Out,,FALSE,FALSE,FALSE
+42395,6,escape_mode_id,Escape mode,ESMDB,Dorm Break,Dorm Break,,FALSE,FALSE,FALSE
+42396,7,escape_mode_id,Escape mode,ESMCP,Containment Penetration,Containment Penetration,,FALSE,FALSE,FALSE
+42397,8,escape_mode_id,Escape mode,ESMPF,Physical Force,Physical Force,,FALSE,FALSE,FALSE
+42398,9,escape_mode_id,Escape mode,ESMEW,Exploitation of Weakness,Exploitation of Weakness,,FALSE,FALSE,FALSE
+42399,10,escape_mode_id,Escape mode,ESMEC,Exploitation of Corruption,Exploitation of Corruption,,FALSE,FALSE,FALSE
+42400,11,escape_mode_id,Escape mode,ESMOA,Outside Aid,Outside Aid,,FALSE,FALSE,FALSE
+42401,1,si_loa_risk_id,LOA Risk,LOAFR,Flight risk,Flight risk,,FALSE,FALSE,FALSE
+42402,2,si_loa_risk_id,LOA Risk,LOAEH,Exposure to harm,Exposure to harm,,FALSE,FALSE,FALSE
+42403,1,loa_condition_id,LOA Conditions,LOCRC,Report to a chief,Report to a chief,,FALSE,FALSE,FALSE
+42404,2,loa_condition_id,LOA Conditions,LOPOR,Period of return,Period of return,,FALSE,FALSE,FALSE
+42405,3,loa_condition_id,LOA Conditions,LOBOC,Behaviour of the Child,Behaviour of the Child,,FALSE,FALSE,FALSE
+42406,4,loa_condition_id,LOA Conditions,LOHEI,Home Environment (Major issue still active),Home Environment (Major issue still active),,FALSE,FALSE,FALSE
+42407,1,loa_reason_grant_id,LOA reasons,LORFI,Family issues (Bereavement),Family issues,,FALSE,FALSE,FALSE
+42408,2,loa_reason_grant_id,LOA reasons,LORHO,Holiday,Holiday,,FALSE,FALSE,FALSE
+42409,3,loa_reason_grant_id,LOA reasons,LORSE,Sitting for the National Exam,Sitting for the National Exam,,FALSE,FALSE,FALSE
+42410,4,loa_reason_grant_id,LOA reasons,LORBO,Bonding,Bonding,,FALSE,FALSE,FALSE
+42411,5,loa_reason_grant_id,LOA reasons,LORRP,Request from the Parents,Request from the Parents,,FALSE,FALSE,FALSE
+42412,1,si_transfer_reason_id,Transfer reason,SITVT,Vocational and Proficiency Training,Vocational and Proficiency Training,,FALSE,FALSE,FALSE
+42413,2,si_transfer_reason_id,Transfer reason,SITCE,Continuity of formal education,Continuity of formal education,,FALSE,FALSE,FALSE
+42414,3,si_transfer_reason_id,Transfer reason,SITPC,Protection and Care,Protection and Care,,FALSE,FALSE,FALSE
+42415,2,ac_water_source_id,Water source,WSRWA,Rain,Rain,,FALSE,FALSE,FALSE
